@@ -47,7 +47,7 @@ PowerShellのビルドは `$env:KITCHEN_WRANGLER_CONFIG='wrangler.production.jso
 
 トークンの署名・issuer・audience・有効期限・subjectとオリジンを検証します。[Cloudflare公式のJWT検証手順](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)
 
-別の認証方式を実装する場合は `lib/access.ts` のサーバー側判定を交換し、`worker/index.ts` と `app/api/state/route.ts` のGET/PUT両方を保護してください。画面のボタンを隠すだけではAPIは保護できません。署名・期限・発行先・セッションと、読み書きの権限をサーバーで確認してください。APIの `accessMode` と画面の注意書きも実際の制限に合わせます。役割分担や複数店舗の分離は別途実装が必要です。
+別の認証方式を実装する場合は `lib/access.ts` のサーバー側判定を交換し、`worker/index.ts` と `app/api/state/route.ts` のGET/PUT両方を保護してください。画面のボタンを隠すだけではAPIは保護できません。署名・期限・発行先・セッションと、読み書きの権限をサーバーで確認してください。APIの `accessMode`、サイドバーのアクセス範囲表示、免責事項の内容も実際の制限に合わせます。役割分担や複数店舗の分離は別途実装が必要です。
 
 認証を後から付けても、公開中に取得されたデータを回収できるわけではありません。免責事項と利用者への説明は各設置先の運用に合わせて更新してください。
 
