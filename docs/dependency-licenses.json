@@ -1,0 +1,3805 @@
+{
+  "lockfileVersion": 3,
+  "packages": [
+    {
+      "path": "node_modules/@alloc/quick-lru",
+      "name": "@alloc/quick-lru",
+      "version": "5.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/kv-asset-handler",
+      "name": "@cloudflare/kv-asset-handler",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/unenv-preset",
+      "name": "@cloudflare/unenv-preset",
+      "version": "2.16.2",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin",
+      "name": "@cloudflare/vite-plugin",
+      "version": "1.72.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workerd-darwin-64",
+      "name": "@cloudflare/workerd-darwin-64",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workerd-darwin-64",
+      "name": "@cloudflare/workerd-darwin-64",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workerd-darwin-arm64",
+      "name": "@cloudflare/workerd-darwin-arm64",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workerd-darwin-arm64",
+      "name": "@cloudflare/workerd-darwin-arm64",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workerd-linux-64",
+      "name": "@cloudflare/workerd-linux-64",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workerd-linux-64",
+      "name": "@cloudflare/workerd-linux-64",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workerd-linux-arm64",
+      "name": "@cloudflare/workerd-linux-arm64",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workerd-linux-arm64",
+      "name": "@cloudflare/workerd-linux-arm64",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workerd-windows-64",
+      "name": "@cloudflare/workerd-windows-64",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workerd-windows-64",
+      "name": "@cloudflare/workerd-windows-64",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@cloudflare/workers-types",
+      "name": "@cloudflare/workers-types",
+      "version": "4.20260515.1",
+      "license": "MIT OR Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/miniflare/node_modules/@cloudflare/workers-types",
+      "name": "@cloudflare/workers-types",
+      "version": "5.20261207.1",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/wrangler/node_modules/@cloudflare/workers-types",
+      "name": "@cloudflare/workers-types",
+      "version": "5.20261207.1",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/workers-utils",
+      "name": "@cloudflare/workers-utils",
+      "version": "0.61.0",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/workers-utils",
+      "name": "@cloudflare/workers-utils",
+      "version": "0.63.0",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cspotcode/source-map-support",
+      "name": "@cspotcode/source-map-support",
+      "version": "0.8.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@drizzle-team/brocli",
+      "name": "@drizzle-team/brocli",
+      "version": "0.10.2",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@emnapi/core",
+      "name": "@emnapi/core",
+      "version": "1.10.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@emnapi/runtime",
+      "name": "@emnapi/runtime",
+      "version": "1.11.3",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@emnapi/wasi-threads",
+      "name": "@emnapi/wasi-threads",
+      "version": "1.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils",
+      "name": "@esbuild-kit/core-utils",
+      "version": "3.3.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@esbuild-kit/esm-loader",
+      "name": "@esbuild-kit/esm-loader",
+      "version": "2.6.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/aix-ppc64",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/aix-ppc64",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/aix-ppc64",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/android-arm",
+      "name": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/android-arm",
+      "name": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/android-arm",
+      "name": "@esbuild/android-arm",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/android-arm64",
+      "name": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/android-arm64",
+      "name": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/android-arm64",
+      "name": "@esbuild/android-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/android-x64",
+      "name": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/android-x64",
+      "name": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/android-x64",
+      "name": "@esbuild/android-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/darwin-arm64",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/darwin-arm64",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/darwin-arm64",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/darwin-x64",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/darwin-x64",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/darwin-x64",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/freebsd-arm64",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/freebsd-arm64",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/freebsd-arm64",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/freebsd-x64",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/freebsd-x64",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/freebsd-x64",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-arm",
+      "name": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-arm",
+      "name": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-arm",
+      "name": "@esbuild/linux-arm",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-arm64",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-arm64",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-arm64",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-ia32",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-ia32",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-ia32",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-loong64",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-loong64",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-loong64",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-mips64el",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-mips64el",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-mips64el",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-ppc64",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-ppc64",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-ppc64",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-riscv64",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-riscv64",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-riscv64",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-s390x",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-s390x",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-s390x",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/linux-x64",
+      "name": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/linux-x64",
+      "name": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/linux-x64",
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/netbsd-arm64",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/netbsd-arm64",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/netbsd-arm64",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/netbsd-x64",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/netbsd-x64",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/netbsd-x64",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/openbsd-arm64",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/openbsd-arm64",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/openbsd-arm64",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/openbsd-x64",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/openbsd-x64",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/openbsd-x64",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/openharmony-arm64",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/openharmony-arm64",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/openharmony-arm64",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/sunos-x64",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/sunos-x64",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/sunos-x64",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/win32-arm64",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/win32-arm64",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/win32-arm64",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/win32-ia32",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/win32-ia32",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/win32-ia32",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/@esbuild/win32-x64",
+      "name": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/@esbuild/win32-x64",
+      "name": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64",
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/colour",
+      "name": "@img/colour",
+      "version": "1.1.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@img/sharp-darwin-arm64",
+      "name": "@img/sharp-darwin-arm64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-darwin-arm64",
+      "name": "@img/sharp-darwin-arm64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-darwin-x64",
+      "name": "@img/sharp-darwin-x64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-darwin-x64",
+      "name": "@img/sharp-darwin-x64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-freebsd-wasm32",
+      "name": "@img/sharp-freebsd-wasm32",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-freebsd-wasm32",
+      "name": "@img/sharp-freebsd-wasm32",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-darwin-arm64",
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-darwin-arm64",
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-darwin-x64",
+      "name": "@img/sharp-libvips-darwin-x64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-darwin-x64",
+      "name": "@img/sharp-libvips-darwin-x64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-arm",
+      "name": "@img/sharp-libvips-linux-arm",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-arm",
+      "name": "@img/sharp-libvips-linux-arm",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-arm64",
+      "name": "@img/sharp-libvips-linux-arm64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-arm64",
+      "name": "@img/sharp-libvips-linux-arm64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-ppc64",
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-ppc64",
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-riscv64",
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-riscv64",
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-s390x",
+      "name": "@img/sharp-libvips-linux-s390x",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-s390x",
+      "name": "@img/sharp-libvips-linux-s390x",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linux-x64",
+      "name": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linux-x64",
+      "name": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linuxmusl-arm64",
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linuxmusl-arm64",
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-libvips-linuxmusl-x64",
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "version": "1.3.4",
+      "license": "LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-libvips-linuxmusl-x64",
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "version": "1.3.5",
+      "license": "LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-arm",
+      "name": "@img/sharp-linux-arm",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-arm",
+      "name": "@img/sharp-linux-arm",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-arm64",
+      "name": "@img/sharp-linux-arm64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-arm64",
+      "name": "@img/sharp-linux-arm64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-ppc64",
+      "name": "@img/sharp-linux-ppc64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-ppc64",
+      "name": "@img/sharp-linux-ppc64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-riscv64",
+      "name": "@img/sharp-linux-riscv64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-riscv64",
+      "name": "@img/sharp-linux-riscv64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-s390x",
+      "name": "@img/sharp-linux-s390x",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-s390x",
+      "name": "@img/sharp-linux-s390x",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linux-x64",
+      "name": "@img/sharp-linux-x64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linux-x64",
+      "name": "@img/sharp-linux-x64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linuxmusl-arm64",
+      "name": "@img/sharp-linuxmusl-arm64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linuxmusl-arm64",
+      "name": "@img/sharp-linuxmusl-arm64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-linuxmusl-x64",
+      "name": "@img/sharp-linuxmusl-x64",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-linuxmusl-x64",
+      "name": "@img/sharp-linuxmusl-x64",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-wasm32",
+      "name": "@img/sharp-wasm32",
+      "version": "0.35.5",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-wasm32",
+      "name": "@img/sharp-wasm32",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-webcontainers-wasm32",
+      "name": "@img/sharp-webcontainers-wasm32",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-webcontainers-wasm32",
+      "name": "@img/sharp-webcontainers-wasm32",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-arm64",
+      "name": "@img/sharp-win32-arm64",
+      "version": "0.35.5",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-win32-arm64",
+      "name": "@img/sharp-win32-arm64",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-ia32",
+      "name": "@img/sharp-win32-ia32",
+      "version": "0.35.5",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-win32-ia32",
+      "name": "@img/sharp-win32-ia32",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@img/sharp-win32-x64",
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.5",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/next/node_modules/@img/sharp-win32-x64",
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@jridgewell/gen-mapping",
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@jridgewell/remapping",
+      "name": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@jridgewell/resolve-uri",
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.3",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@jridgewell/source-map",
+      "name": "@jridgewell/source-map",
+      "version": "0.3.11",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@jridgewell/sourcemap-codec",
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@jridgewell/trace-mapping",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cspotcode/source-map-support/node_modules/@jridgewell/trace-mapping",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.9",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@napi-rs/wasm-runtime",
+      "name": "@napi-rs/wasm-runtime",
+      "version": "1.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/env",
+      "name": "@next/env",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization",
+      "name": "@next/safe-image-optimization",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-darwin-arm64",
+      "name": "@next/safe-image-optimization-darwin-arm64",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-darwin-x64",
+      "name": "@next/safe-image-optimization-darwin-x64",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-freebsd-wasm",
+      "name": "@next/safe-image-optimization-freebsd-wasm",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-linux-arm64-gnu",
+      "name": "@next/safe-image-optimization-linux-arm64-gnu",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-linux-arm64-musl",
+      "name": "@next/safe-image-optimization-linux-arm64-musl",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-linux-riscv64-gnu",
+      "name": "@next/safe-image-optimization-linux-riscv64-gnu",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-linux-x64-gnu",
+      "name": "@next/safe-image-optimization-linux-x64-gnu",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-linux-x64-musl",
+      "name": "@next/safe-image-optimization-linux-x64-musl",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-webcontainers-wasm",
+      "name": "@next/safe-image-optimization-webcontainers-wasm",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-win32-arm64-msvc",
+      "name": "@next/safe-image-optimization-win32-arm64-msvc",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/safe-image-optimization-win32-x64-msvc",
+      "name": "@next/safe-image-optimization-win32-x64-msvc",
+      "version": "0.0.5",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-darwin-arm64",
+      "name": "@next/swc-darwin-arm64",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-darwin-x64",
+      "name": "@next/swc-darwin-x64",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-linux-arm64-gnu",
+      "name": "@next/swc-linux-arm64-gnu",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-linux-arm64-musl",
+      "name": "@next/swc-linux-arm64-musl",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-linux-x64-gnu",
+      "name": "@next/swc-linux-x64-gnu",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-linux-x64-musl",
+      "name": "@next/swc-linux-x64-musl",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-win32-arm64-msvc",
+      "name": "@next/swc-win32-arm64-msvc",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@next/swc-win32-x64-msvc",
+      "name": "@next/swc-win32-x64-msvc",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@nodelib/fs.scandir",
+      "name": "@nodelib/fs.scandir",
+      "version": "2.1.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@nodelib/fs.stat",
+      "name": "@nodelib/fs.stat",
+      "version": "2.0.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@nodelib/fs.walk",
+      "name": "@nodelib/fs.walk",
+      "version": "1.2.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@oxc-project/types",
+      "name": "@oxc-project/types",
+      "version": "0.161.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@poppinss/colors",
+      "name": "@poppinss/colors",
+      "version": "4.1.6",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@poppinss/dumper",
+      "name": "@poppinss/dumper",
+      "version": "0.6.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@poppinss/exception",
+      "name": "@poppinss/exception",
+      "version": "1.2.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@resvg/resvg-wasm",
+      "name": "@resvg/resvg-wasm",
+      "version": "2.4.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@rolldown/binding-android-arm-eabi",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-android-arm64",
+      "name": "@rolldown/binding-android-arm64",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-darwin-arm64",
+      "name": "@rolldown/binding-darwin-arm64",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-darwin-x64",
+      "name": "@rolldown/binding-darwin-x64",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-freebsd-x64",
+      "name": "@rolldown/binding-freebsd-x64",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm-gnueabihf",
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm64-gnu",
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-arm64-musl",
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-ppc64-gnu",
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-s390x-gnu",
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-x64-gnu",
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-linux-x64-musl",
+      "name": "@rolldown/binding-linux-x64-musl",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-openharmony-arm64",
+      "name": "@rolldown/binding-openharmony-arm64",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-wasm32-wasi",
+      "name": "@rolldown/binding-wasm32-wasi",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-win32-arm64-msvc",
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/binding-win32-x64-msvc",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@rolldown/pluginutils",
+      "name": "@rolldown/pluginutils",
+      "version": "1.1.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@shuding/opentype.js",
+      "name": "@shuding/opentype.js",
+      "version": "1.4.0-beta.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@sindresorhus/is",
+      "name": "@sindresorhus/is",
+      "version": "7.2.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@speed-highlight/core",
+      "name": "@speed-highlight/core",
+      "version": "1.2.24",
+      "license": "CC0-1.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@swc/helpers",
+      "name": "@swc/helpers",
+      "version": "0.5.24",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@tailwindcss/node",
+      "name": "@tailwindcss/node",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide",
+      "name": "@tailwindcss/oxide",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-android-arm64",
+      "name": "@tailwindcss/oxide-android-arm64",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-darwin-arm64",
+      "name": "@tailwindcss/oxide-darwin-arm64",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-darwin-x64",
+      "name": "@tailwindcss/oxide-darwin-x64",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-freebsd-x64",
+      "name": "@tailwindcss/oxide-freebsd-x64",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-linux-arm-gnueabihf",
+      "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-linux-arm64-gnu",
+      "name": "@tailwindcss/oxide-linux-arm64-gnu",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-linux-arm64-musl",
+      "name": "@tailwindcss/oxide-linux-arm64-musl",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-linux-x64-gnu",
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-linux-x64-musl",
+      "name": "@tailwindcss/oxide-linux-x64-musl",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi",
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-win32-arm64-msvc",
+      "name": "@tailwindcss/oxide-win32-arm64-msvc",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-win32-x64-msvc",
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@tailwindcss/postcss",
+      "name": "@tailwindcss/postcss",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@tybys/wasm-util",
+      "name": "@tybys/wasm-util",
+      "version": "0.10.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/@types/estree",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/json-schema",
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/cloudflare/node_modules/@types/node",
+      "name": "@types/node",
+      "version": "18.19.130",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/node",
+      "name": "@types/node",
+      "version": "22.19.19",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/node-fetch",
+      "name": "@types/node-fetch",
+      "version": "2.6.13",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/react",
+      "name": "@types/react",
+      "version": "19.2.14",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/react-dom",
+      "name": "@types/react-dom",
+      "version": "19.2.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/ws",
+      "name": "@types/ws",
+      "version": "8.5.10",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/yargs",
+      "name": "@types/yargs",
+      "version": "17.0.24",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@types/yargs-parser",
+      "name": "@types/yargs-parser",
+      "version": "21.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@unpic/core",
+      "name": "@unpic/core",
+      "version": "1.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@unpic/react",
+      "name": "@unpic/react",
+      "version": "1.0.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@vercel/og",
+      "name": "@vercel/og",
+      "version": "1.0.3",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@vinext/types",
+      "name": "@vinext/types",
+      "version": "1.0.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@vitejs/plugin-react",
+      "name": "@vitejs/plugin-react",
+      "version": "6.3.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@vitejs/plugin-rsc",
+      "name": "@vitejs/plugin-rsc",
+      "version": "0.5.41",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/ast",
+      "name": "@webassemblyjs/ast",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/floating-point-hex-parser",
+      "name": "@webassemblyjs/floating-point-hex-parser",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/helper-api-error",
+      "name": "@webassemblyjs/helper-api-error",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/helper-buffer",
+      "name": "@webassemblyjs/helper-buffer",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/helper-numbers",
+      "name": "@webassemblyjs/helper-numbers",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/helper-wasm-bytecode",
+      "name": "@webassemblyjs/helper-wasm-bytecode",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/helper-wasm-section",
+      "name": "@webassemblyjs/helper-wasm-section",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/ieee754",
+      "name": "@webassemblyjs/ieee754",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/leb128",
+      "name": "@webassemblyjs/leb128",
+      "version": "1.13.2",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/utf8",
+      "name": "@webassemblyjs/utf8",
+      "version": "1.13.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/wasm-edit",
+      "name": "@webassemblyjs/wasm-edit",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/wasm-gen",
+      "name": "@webassemblyjs/wasm-gen",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/wasm-opt",
+      "name": "@webassemblyjs/wasm-opt",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/wasm-parser",
+      "name": "@webassemblyjs/wasm-parser",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@webassemblyjs/wast-printer",
+      "name": "@webassemblyjs/wast-printer",
+      "version": "1.14.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@xtuc/ieee754",
+      "name": "@xtuc/ieee754",
+      "version": "1.2.0",
+      "license": "BSD-3-Clause",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@xtuc/long",
+      "name": "@xtuc/long",
+      "version": "4.2.2",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/abort-controller",
+      "name": "abort-controller",
+      "version": "3.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/acorn",
+      "name": "acorn",
+      "version": "8.19.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/acorn-loose",
+      "name": "acorn-loose",
+      "version": "8.5.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/agentkeepalive",
+      "name": "agentkeepalive",
+      "version": "4.6.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ajv",
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ajv-formats",
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ajv-keywords",
+      "name": "ajv-keywords",
+      "version": "5.1.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/asynckit",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/base64-js",
+      "name": "base64-js",
+      "version": "0.0.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/baseline-browser-mapping",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.43",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/braces",
+      "name": "braces",
+      "version": "3.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/browserslist",
+      "name": "browserslist",
+      "version": "4.29.6",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/buffer-from",
+      "name": "buffer-from",
+      "version": "1.1.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/call-bind-apply-helpers",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/camelize",
+      "name": "camelize",
+      "version": "1.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/caniuse-lite",
+      "name": "caniuse-lite",
+      "version": "1.0.30001832",
+      "license": "CC-BY-4.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/chalk",
+      "name": "chalk",
+      "version": "5.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/chrome-trace-event",
+      "name": "chrome-trace-event",
+      "version": "1.0.4",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/client-only",
+      "name": "client-only",
+      "version": "0.0.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/cloudflare",
+      "name": "cloudflare",
+      "version": "5.2.0",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/color-name",
+      "name": "color-name",
+      "version": "1.1.4",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/combined-stream",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/commander",
+      "name": "commander",
+      "version": "2.20.3",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/cookie",
+      "name": "cookie",
+      "version": "1.1.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/css-background-parser",
+      "name": "css-background-parser",
+      "version": "0.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/css-box-shadow",
+      "name": "css-box-shadow",
+      "version": "1.0.0-3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/css-color-keywords",
+      "name": "css-color-keywords",
+      "version": "1.0.0",
+      "license": "ISC",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/css-gradient-parser",
+      "name": "css-gradient-parser",
+      "version": "0.0.17",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/css-to-react-native",
+      "name": "css-to-react-native",
+      "version": "3.2.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/csstype",
+      "name": "csstype",
+      "version": "3.2.4",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/delayed-stream",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/detect-libc",
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/devtools-protocol",
+      "name": "devtools-protocol",
+      "version": "0.0.1182435",
+      "license": "BSD-3-Clause",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/dotenv",
+      "name": "dotenv",
+      "version": "16.3.1",
+      "license": "BSD-2-Clause",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/drizzle-kit",
+      "name": "drizzle-kit",
+      "version": "0.31.11",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/drizzle-orm",
+      "name": "drizzle-orm",
+      "version": "0.45.2",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/dunder-proto",
+      "name": "dunder-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/electron-to-chromium",
+      "name": "electron-to-chromium",
+      "version": "1.5.504",
+      "license": "ISC",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/emoji-regex-xs",
+      "name": "emoji-regex-xs",
+      "version": "2.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/enhanced-resolve",
+      "name": "enhanced-resolve",
+      "version": "5.27.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/error-stack-parser-es",
+      "name": "error-stack-parser-es",
+      "version": "1.0.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/es-define-property",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/es-errors",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vite-plugin-dynamic-import/node_modules/es-module-lexer",
+      "name": "es-module-lexer",
+      "version": "1.7.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/es-module-lexer",
+      "name": "es-module-lexer",
+      "version": "3.0.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/es-object-atoms",
+      "name": "es-object-atoms",
+      "version": "1.1.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/es-set-tostringtag",
+      "name": "es-set-tostringtag",
+      "version": "2.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@esbuild-kit/core-utils/node_modules/esbuild",
+      "name": "esbuild",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/drizzle-kit/node_modules/esbuild",
+      "name": "esbuild",
+      "version": "0.25.12",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/esbuild",
+      "name": "esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/escalade",
+      "name": "escalade",
+      "version": "3.2.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/escape-html",
+      "name": "escape-html",
+      "version": "1.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/estree-walker",
+      "name": "estree-walker",
+      "version": "3.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/event-target-shim",
+      "name": "event-target-shim",
+      "version": "5.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/events",
+      "name": "events",
+      "version": "3.3.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fast-deep-equal",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fast-glob",
+      "name": "fast-glob",
+      "version": "3.3.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fast-uri",
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "license": "BSD-3-Clause",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fastq",
+      "name": "fastq",
+      "version": "1.20.3",
+      "license": "ISC",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fdir",
+      "name": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fflate",
+      "name": "fflate",
+      "version": "0.7.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fill-range",
+      "name": "fill-range",
+      "version": "7.1.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/form-data",
+      "name": "form-data",
+      "version": "4.0.7",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/form-data-encoder",
+      "name": "form-data-encoder",
+      "version": "1.7.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/formdata-node",
+      "name": "formdata-node",
+      "version": "4.4.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/fsevents",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/function-bind",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/get-intrinsic",
+      "name": "get-intrinsic",
+      "version": "1.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/get-proto",
+      "name": "get-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/get-tsconfig",
+      "name": "get-tsconfig",
+      "version": "4.14.7",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/glob-parent",
+      "name": "glob-parent",
+      "version": "5.1.2",
+      "license": "ISC",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/gopd",
+      "name": "gopd",
+      "version": "1.2.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/graceful-fs",
+      "name": "graceful-fs",
+      "version": "4.2.12",
+      "license": "BlueOak-1.0.0",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/harfbuzzjs",
+      "name": "harfbuzzjs",
+      "version": "0.10.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/has-flag",
+      "name": "has-flag",
+      "version": "4.0.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/has-symbols",
+      "name": "has-symbols",
+      "version": "1.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/has-tostringtag",
+      "name": "has-tostringtag",
+      "version": "1.0.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/hasown",
+      "name": "hasown",
+      "version": "2.0.4",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/hex-rgb",
+      "name": "hex-rgb",
+      "version": "4.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/humanize-ms",
+      "name": "humanize-ms",
+      "version": "1.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ipaddr.js",
+      "name": "ipaddr.js",
+      "version": "2.5.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/is-extglob",
+      "name": "is-extglob",
+      "version": "2.1.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/is-glob",
+      "name": "is-glob",
+      "version": "4.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/is-number",
+      "name": "is-number",
+      "version": "7.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/jest-worker",
+      "name": "jest-worker",
+      "version": "27.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/jiti",
+      "name": "jiti",
+      "version": "2.7.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/jose",
+      "name": "jose",
+      "version": "6.1.3",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/js-tokens",
+      "name": "js-tokens",
+      "version": "10.0.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/json-schema-traverse",
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/kleur",
+      "name": "kleur",
+      "version": "4.1.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/lightningcss",
+      "name": "lightningcss",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss",
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/lightningcss-android-arm64",
+      "name": "lightningcss-android-arm64",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-android-arm64",
+      "name": "lightningcss-android-arm64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-darwin-arm64",
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-darwin-arm64",
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-darwin-x64",
+      "name": "lightningcss-darwin-x64",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-darwin-x64",
+      "name": "lightningcss-darwin-x64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-freebsd-x64",
+      "name": "lightningcss-freebsd-x64",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-freebsd-x64",
+      "name": "lightningcss-freebsd-x64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-linux-arm-gnueabihf",
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-linux-arm-gnueabihf",
+      "name": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-linux-arm64-gnu",
+      "name": "lightningcss-linux-arm64-gnu",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-linux-arm64-gnu",
+      "name": "lightningcss-linux-arm64-gnu",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-linux-arm64-musl",
+      "name": "lightningcss-linux-arm64-musl",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-linux-arm64-musl",
+      "name": "lightningcss-linux-arm64-musl",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-linux-x64-gnu",
+      "name": "lightningcss-linux-x64-gnu",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-linux-x64-gnu",
+      "name": "lightningcss-linux-x64-gnu",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-linux-x64-musl",
+      "name": "lightningcss-linux-x64-musl",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-linux-x64-musl",
+      "name": "lightningcss-linux-x64-musl",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-win32-arm64-msvc",
+      "name": "lightningcss-win32-arm64-msvc",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-win32-arm64-msvc",
+      "name": "lightningcss-win32-arm64-msvc",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/lightningcss-win32-x64-msvc",
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.31.1",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/vite/node_modules/lightningcss-win32-x64-msvc",
+      "name": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/linebreak",
+      "name": "linebreak",
+      "version": "1.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/lucide-react",
+      "name": "lucide-react",
+      "version": "1.31.0",
+      "license": "ISC",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/magic-string",
+      "name": "magic-string",
+      "version": "0.30.21",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@vitejs/plugin-rsc/node_modules/magic-string",
+      "name": "magic-string",
+      "version": "1.4.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/math-intrinsics",
+      "name": "math-intrinsics",
+      "version": "1.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/merge-stream",
+      "name": "merge-stream",
+      "version": "2.0.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/merge2",
+      "name": "merge2",
+      "version": "1.4.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/micromatch",
+      "name": "micromatch",
+      "version": "4.0.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/mime-types/node_modules/mime-db",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/mime-db",
+      "name": "mime-db",
+      "version": "1.54.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/mime-types",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/miniflare",
+      "name": "miniflare",
+      "version": "5.20261201.0-beta",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/miniflare",
+      "name": "miniflare",
+      "version": "5.20261207.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/minimizer-webpack-plugin",
+      "name": "minimizer-webpack-plugin",
+      "version": "5.16.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ms",
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/nanoid",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/napi-windows-process-start-time",
+      "name": "napi-windows-process-start-time",
+      "version": "0.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": true
+    },
+    {
+      "path": "node_modules/neo-async",
+      "name": "neo-async",
+      "version": "2.6.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/next",
+      "name": "next",
+      "version": "16.5.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/node-domexception",
+      "name": "node-domexception",
+      "version": "1.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/node-fetch",
+      "name": "node-fetch",
+      "version": "2.7.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/node-releases",
+      "name": "node-releases",
+      "version": "2.0.67",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/obug",
+      "name": "obug",
+      "version": "3.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/pako",
+      "name": "pako",
+      "version": "0.2.9",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/parse-css-color",
+      "name": "parse-css-color",
+      "version": "0.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/path-to-regexp",
+      "name": "path-to-regexp",
+      "version": "6.3.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/pathe",
+      "name": "pathe",
+      "version": "2.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/picocolors",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/micromatch/node_modules/picomatch",
+      "name": "picomatch",
+      "version": "2.3.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/picomatch",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/next/node_modules/postcss",
+      "name": "postcss",
+      "version": "8.5.23",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/postcss",
+      "name": "postcss",
+      "version": "8.5.34",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/postcss-value-parser",
+      "name": "postcss-value-parser",
+      "version": "4.2.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/queue-microtask",
+      "name": "queue-microtask",
+      "version": "1.2.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/react",
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/react-dom",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/react-server-dom-webpack",
+      "name": "react-server-dom-webpack",
+      "version": "19.3.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/require-from-string",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/resolve-pkg-maps",
+      "name": "resolve-pkg-maps",
+      "version": "1.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/reusify",
+      "name": "reusify",
+      "version": "1.1.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/rolldown",
+      "name": "rolldown",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/run-parallel",
+      "name": "run-parallel",
+      "version": "1.2.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/satori",
+      "name": "satori",
+      "version": "0.33.5",
+      "license": "MPL-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/scheduler",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/schema-utils",
+      "name": "schema-utils",
+      "version": "4.8.6",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/semver",
+      "name": "semver",
+      "version": "7.8.6",
+      "license": "ISC",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/sharp",
+      "name": "sharp",
+      "version": "0.35.5",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/next/node_modules/sharp",
+      "name": "sharp",
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/source-map",
+      "name": "source-map",
+      "version": "0.6.1",
+      "license": "BSD-3-Clause",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/source-map-js",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "license": "BSD-3-Clause",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/source-map-support",
+      "name": "source-map-support",
+      "version": "0.5.21",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/srvx",
+      "name": "srvx",
+      "version": "1.0.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/string.prototype.codepointat",
+      "name": "string.prototype.codepointat",
+      "version": "0.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/strip-literal",
+      "name": "strip-literal",
+      "version": "4.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/styled-jsx",
+      "name": "styled-jsx",
+      "version": "5.1.6",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@poppinss/dumper/node_modules/supports-color",
+      "name": "supports-color",
+      "version": "10.2.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/supports-color",
+      "name": "supports-color",
+      "version": "8.1.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tailwindcss",
+      "name": "tailwindcss",
+      "version": "4.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tapable",
+      "name": "tapable",
+      "version": "2.3.6",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/terser",
+      "name": "terser",
+      "version": "5.51.4",
+      "license": "BSD-2-Clause",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tiny-inflate",
+      "name": "tiny-inflate",
+      "version": "1.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tinyglobby",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/to-regex-range",
+      "name": "to-regex-range",
+      "version": "5.0.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tr46",
+      "name": "tr46",
+      "version": "0.0.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/tslib",
+      "name": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "dev": false,
+      "optional": true
+    },
+    {
+      "path": "node_modules/tsx",
+      "name": "tsx",
+      "version": "4.23.15",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/turbo-stream",
+      "name": "turbo-stream",
+      "version": "3.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/typescript",
+      "name": "typescript",
+      "version": "5.9.3",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/undici",
+      "name": "undici",
+      "version": "7.30.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/cloudflare/node_modules/undici-types",
+      "name": "undici-types",
+      "version": "5.26.5",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/undici-types",
+      "name": "undici-types",
+      "version": "6.21.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/unenv",
+      "name": "unenv",
+      "version": "2.0.0-rc.24",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/unicode-trie",
+      "name": "unicode-trie",
+      "version": "2.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/unpic",
+      "name": "unpic",
+      "version": "4.2.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/update-browserslist-db",
+      "name": "update-browserslist-db",
+      "version": "1.4.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vinext",
+      "name": "vinext",
+      "version": "1.4.8",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vite",
+      "name": "vite",
+      "version": "8.4.2",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vite-plugin-commonjs",
+      "name": "vite-plugin-commonjs",
+      "version": "0.10.4",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vite-plugin-dynamic-import",
+      "name": "vite-plugin-dynamic-import",
+      "version": "1.6.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/vitefu",
+      "name": "vitefu",
+      "version": "1.1.4",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/watchpack",
+      "name": "watchpack",
+      "version": "2.6.4",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/web-streams-polyfill",
+      "name": "web-streams-polyfill",
+      "version": "4.0.0-beta.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/web-vitals",
+      "name": "web-vitals",
+      "version": "4.2.4",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/webidl-conversions",
+      "name": "webidl-conversions",
+      "version": "3.0.1",
+      "license": "BSD-2-Clause",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/webpack",
+      "name": "webpack",
+      "version": "5.113.0",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/webpack-sources",
+      "name": "webpack-sources",
+      "version": "3.7.1",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    },
+    {
+      "path": "node_modules/whatwg-url",
+      "name": "whatwg-url",
+      "version": "5.0.0",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/workerd",
+      "name": "workerd",
+      "version": "1.20261201.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/workerd",
+      "name": "workerd",
+      "version": "1.20261207.1",
+      "license": "Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/@cloudflare/vite-plugin/node_modules/wrangler",
+      "name": "wrangler",
+      "version": "4.171.0",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/wrangler",
+      "name": "wrangler",
+      "version": "4.172.1",
+      "license": "MIT OR Apache-2.0",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/ws",
+      "name": "ws",
+      "version": "8.23.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/yoga-layout",
+      "name": "yoga-layout",
+      "version": "3.2.1",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/youch",
+      "name": "youch",
+      "version": "4.1.0-beta.10",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/youch-core",
+      "name": "youch-core",
+      "version": "0.3.3",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/miniflare/node_modules/zod",
+      "name": "zod",
+      "version": "4.6.6",
+      "license": "MIT",
+      "dev": true,
+      "optional": false
+    },
+    {
+      "path": "node_modules/zod",
+      "name": "zod",
+      "version": "4.6.7",
+      "license": "MIT",
+      "dev": false,
+      "optional": false
+    }
+  ]
+}
