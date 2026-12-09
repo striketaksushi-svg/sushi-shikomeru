@@ -1,0 +1,44 @@
+name: Checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm audit --audit-level=moderate
+      - run: npm run db:migrate
+      - run: npm run build
+      - name: Anonymous API and optional authentication checks
+        shell: bash
+        run: |
+          PORT=5175 npm run dev > /tmp/kitchen-dev.log 2>&1 &
+          kitchen_dev_pid=$!
+          PORT=8789 npm start > /tmp/kitchen-preview.log 2>&1 &
+          kitchen_preview_pid=$!
+          PORT=8790 npm start -- --var AUTH_MODE:cloudflare-access > /tmp/kitchen-protected.log 2>&1 &
+          kitchen_protected_pid=$!
+          trap 'kill "$kitchen_dev_pid" "$kitchen_preview_pid" "$kitchen_protected_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:5175/api/state > /dev/null && [ "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8789/api/state)" = 200 ] && [ "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8790/api/state)" = 401 ]; then break; fi
+            sleep 1
+          done
+          npm run test:api
+          npm run test:production
+          TEST_ORIGIN=http://127.0.0.1:8790 EXPECTED_ACCESS=restricted npm run test:production
