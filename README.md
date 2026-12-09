@@ -78,6 +78,12 @@ npm audit
 
 技術構成はReact / TypeScript / Vinext / Vite / Cloudflare Workers・D1 / Drizzle ORMです。Vinextの互換性には制約があるため、依存更新時は型検査・テスト・実際の画面を確認します。[Vinext公式](https://github.com/cloudflare/vinext)
 
+## 連絡先
+
+X：[@striketak](https://x.com/striketak)
+
+不具合・改善提案は[GitHub Issues](https://github.com/striketaksushi-svg/sushi-shikomeru/issues)、脆弱性の報告は[セキュリティ方針](SECURITY.md)を参照してください。
+
 ## ライセンス
 
 [MIT License](LICENSE)。著作権表記：`Copyright (c) 2026 寿司仕込めるくん contributors`。
